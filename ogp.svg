@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#3a0f1f"/>
+      <stop offset="55%" stop-color="#1a0812"/>
+      <stop offset="100%" stop-color="#07030a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="30%">
+      <stop offset="0%" stop-color="#ff3b5c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff3b5c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4d998"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f4d998"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="600" cy="260" r="260" fill="url(#glow)"/>
+  <ellipse cx="430" cy="255" rx="16" ry="26" fill="#ff3b5c"/>
+  <ellipse cx="770" cy="255" rx="16" ry="26" fill="#ff3b5c"/>
+  <text x="600" y="420" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', serif" font-size="72" fill="url(#gold)" font-weight="bold">魔王の城</text>
+  <text x="600" y="480" text-anchor="middle" font-family="Georgia, 'Noto Serif JP', serif" font-size="30" fill="#e8d5c4">よくぞこのサイトを見つけたな</text>
+</svg>
